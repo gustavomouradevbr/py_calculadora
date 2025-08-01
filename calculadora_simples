@@ -1,0 +1,50 @@
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    if b == 0:
+        return "Erro: divisão por zero!"
+
+def exp(a, b):
+    return a ** b
+
+print("Olá esse é uma calculadora desenvolvida em python")
+
+print("Aqui temos os numeros de 1 ate 5")
+
+print("Digite 1 se você quer Somar\nDigite 2 se você quer Subtrair\nDigite 3 se você quer Mutiplicar\nDigite 4 se você quer Dividir\nDigite 5 se você quer fazer exponenciação ")
+
+valor = 0
+
+while valor < 1 or valor > 5:
+  valor = int(input("Escolha uma das opções: "))
+
+if valor == 1:
+    a = int(input("Me diga o valor de a: "))
+    b = int(input("Agora me diga o valor de b: "))
+    print(add(a, b))
+elif valor == 2:
+    a = int(input("Me diga o valor de a: "))
+    b = int(input("Agora me diga o valor de b: "))
+    print(subtract(a, b))
+elif valor == 3:
+    a = int(input("Me diga o valor de a: "))
+    b = int(input("Agora me diga o valor de b: "))
+    print(multiply(a, b))
+elif valor == 4:
+    a = int(input("Me diga o valor de a: "))
+    b = int(input("Agora me diga o valor de b: "))
+    print(divide(a, b))
+elif valor == 5:
+    a = int(input("Me diga o valor de a: "))
+    b = int(input("Agora me diga o valor de b: "))
+    print(exp(a, b))
+
+
+
